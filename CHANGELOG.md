@@ -72,5 +72,5 @@ Initial release of the EduTrack Student Management System.
 ---
 
 <!-- Link references -->
-[Unreleased]: https://example.com/compare/v1.0.0...HEAD
-[1.0.0]: https://example.com/releases/tag/v1.0.0
+[Unreleased]: ../README.md
+[1.0.0]: ../README.md
